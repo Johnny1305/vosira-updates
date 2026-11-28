@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "Vosira 0.1.3",
-  "pub_date": "2026-11-28T23:17:48.326Z",
+  "version": "0.1.4",
+  "notes": "Vosira 0.1.4",
+  "pub_date": "2026-11-28T23:34:22.120Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UXIyaXdjVXVJZkwyS0VGZ1JUcHQ0SVlTUXY1eHlVZTM5V2xEcEpWU0hGNytDUnlybzlmS1Noa1JCbUNSUG1MeEVFTjFuem1kaXA0TWFrNGZtWjNsb2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA3ODY0CWZpbGU6Vm9zaXJhXzAuMS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMwpUVnJBa2ZRaHA3T1NjeXFya0RDWFBhT0ErOGZOOElieHhXQjdIZ1NpV01zWUIvbDllQ24wUXdMVk9sYnhuL0NpakVCcW9FSHJhS3NpWk55L1hNNkhEZz09Cg==",
-      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/v0.1.3/Vosira_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UWxLRENwMkZZYTU3MUpZS0lnZzc3YzlzYWxnalQ2aXNRNysyOE1VaHNLV3MwN0FnWVQ3bDFqRG9ybHJkR0k1TTZtVkJicFpFY0twbGdZT0ZGUjQzd0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4ODU4CWZpbGU6Vm9zaXJhXzAuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNAp4a0x0blAvZERUN2FHNERSL0s4Wm1ENXU3ZVlxNjF5b2JzK0w5MWw3TXlVMHg2dktXd2o5S293a1BySGxNN2RiVS9YWmJpNDNzVjVCbk90UlltMFBDUT09Cg==",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/v0.1.4/Vosira_0.1.4_x64-setup.exe"
     }
   }
 }
