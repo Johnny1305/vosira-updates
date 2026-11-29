@@ -1,0 +1,11 @@
+{
+  "version": "0.2.2",
+  "notes": "Vosira 0.2.2",
+  "pub_date": "2026-11-29T01:22:24.020Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UW9UaUVQbCtmZHVaVEFtWGpHU0VFSk9lemxiaGNiNEtwZlF1bVlQVlBlZEU3ZGJYRlNEbkdYZFlOcjA5aThSR0J2S1pOOVlGaE15bnpDWUluT0JaL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1MzQzCWZpbGU6Vm9zaXJhUnVzdF8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKZzN6VUw5aG1OdlhjTnV0SmdPN2tiNUhKNUhmMGd4Y0RSY1JLcE5uZGRIUUlyRHFsaWY1TG56ZjlxRGt3eE5DeFVJVStPVWV4Sko3V0tGL3IxZ0YyQ2c9PQo=",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/rust-v0.2.2/VosiraRust_0.2.2_x64-setup.exe"
+    }
+  }
+}
