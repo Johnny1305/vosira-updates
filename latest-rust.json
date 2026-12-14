@@ -1,11 +1,11 @@
 {
-  "version": "0.2.22",
-  "notes": "Vosira 0.2.22",
-  "pub_date": "2026-12-13T17:46:11.022Z",
+  "version": "0.2.23",
+  "notes": "Vosira 0.2.23",
+  "pub_date": "2026-12-14T00:12:31.742Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UW9Cakd4aGVzV01sQmRxL3NLZHRpTDVLOTJTRXNIL05KY1RBckFIcktibm1VendnbjIxR2lVL25QUUlrLzNBSXlPVGNSOWozMFpjRU9nNzFZY2hiRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgzOTcwCWZpbGU6Vm9zaXJhUnVzdF8wLjIuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yMgpLQWNnYkw2SW83RW8xMVNaeXNkblI4SVl0Z0w3bUE1VmprWWlob1UwS3NURm1yWUc3MDNQM1YzYmxNVHJreUZzUWdFT3hqVm1yYlhCb2VFRjZnRmxCQT09Cg==",
-      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/rust-v0.2.22/VosiraRust_0.2.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UW50Z01ZamxES2NzNjZVcUJzUjFZWUxlcG5tdWFnUlk5a3lXTGNFZTNCTysvY1VnUW9VcFZxOThBZG1tcTg0K3ZKeUNCNlFkc2JoSU5RSzJ0YkFURmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjA3MTUxCWZpbGU6Vm9zaXJhUnVzdF8wLjIuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yMwpVbllzTGRkOUFmaGkvdTFESU8vdGhwaUlYVEVRTk1rUndCamNCb0RCbTN2QUdLSmlqYk9mQlpBd3RHNzFqVk9YVmt0VlNON3hrNWxCSmxnbW16OXpBdz09Cg==",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/rust-v0.2.23/VosiraRust_0.2.23_x64-setup.exe"
     }
   }
 }
