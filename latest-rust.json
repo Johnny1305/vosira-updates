@@ -1,11 +1,11 @@
 {
-  "version": "0.2.26",
-  "notes": "DKampo 0.2.26",
-  "pub_date": "2026-12-20T16:46:06.633Z",
+  "version": "0.2.27",
+  "notes": "DKampo 0.2.27",
+  "pub_date": "2026-12-21T18:56:16.439Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UWlpOXZXQnU5NDZoR1ZUdmsyTitJTHlUNVdxZWVwWm1wQUZzcVJocHhKT2VUYWRNbjVvdEFYWk40cDR2SnFOeHVXZnp6VmhRZkJGc2U5ZmZPUE4zMEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1MTY2CWZpbGU6REthbXBvXzAuMi4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI2ClhIcWRjQ2I3K1F1VnhCVCtlV2k3UUt3b2ZBNGUzQmgrYUF6WXV1MllzdWJnM3ZZczZhaHUzbzZWdHRneFNTU0Q0QVBGOHBubFkwci9jZjR6MDdueUF3PT0K",
-      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/rust-v0.2.26/DKampo_0.2.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2Y3RnJOSTh1UW44YWk4SmpaT3l4NjE4aXkrWGgvM1k3OVZTVVB0aktPamN2cUhDbDRWSmRCVlUrblJaQmk4d0tZYmRMTmNaNzVRdThlTFRMUGJmZFlKUlhEcnRnYVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5Mzc2CWZpbGU6REthbXBvXzAuMi4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI3CmorR1Jpa2V4clFJWE9jeTMyRmh5VDBJRUR5blNINWNYc3pYU1ZOK1p0alBYTzJkOTQ1NGVuWWx0QmJsTzM4YVhiNll1eTIweHhoV0Q5YkJvYnpHaEFRPT0K",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/rust-v0.2.27/DKampo_0.2.27_x64-setup.exe"
     }
   }
 }
