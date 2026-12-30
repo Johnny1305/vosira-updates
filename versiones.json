@@ -7,5 +7,14 @@
       "notas": "## Novedades de la versión 0.2.31\n\n### 🌾 Parcelas, sin fincas\n- La sección «Fincas» pasa a llamarse «Parcelas»: a la izquierda, tus dueños; a la derecha, las parcelas de cada uno con su mapa y su recinto. El REGA y el NIF viven ahora en la ficha del dueño.\n- Los cuadernos se crean con Dueño, Nombre y Campaña, y las auditorías se eligen por dueño.\n- Para el cliente la sección es de consulta: si necesitas más dueños con parcelas, escríbenos a hola@dkampo.es y te los añadimos.\n- Si eres administrador de DKampo, al pulsar una empresa en Empresas se abre su ficha completa: funciones activas, dueños y parcelas, con altas, edición, borrado e Importar PAC.\n\n### ⬆️ Avisos de versión nueva por niveles\n- Cuando hay una actualización disponible, la app avisa según lo atrasada que esté la tuya: un aviso discreto si es una versión, un recordatorio diario si son varias y un bloqueo que no se puede cerrar si te has quedado muy atrás o si la actualización es obligatoria.\n- En Ajustes puedes volver a ver la actualización disponible; «Ahora no» la silencia tres días (o un día entero si son varias versiones).\n\n### 🎨 Instalador propio de DKampo\n- El instalador es ahora una ventana con la marca de DKampo: animación de arranque, barra de progreso y desinstalador propio. Se instala igual que antes, por usuario y sin permisos de administrador.\n\nSe instala encima de la versión anterior; los datos no se tocan."
     }
   ],
-  "android": []
+  "android": [
+    {
+      "version": "1.5.4",
+      "versionCode": 14,
+      "fecha": "2026-12-30",
+      "obligatoria": false,
+      "notas": "## Novedades de la versión 1.5.4\n\n### 🌾 Parcelas, sin fincas\n- La sección «Fincas» pasa a llamarse «Parcelas»: a la izquierda, tus dueños; a la derecha, las parcelas de cada uno con su mapa. El REGA y el NIF viven ahora en la ficha del dueño.\n- Los cuadernos se crean con dueño, nombre y campaña; las auditorías también se eligen por dueño.\n- Para el cliente la sección es de consulta: si necesitas añadir o cambiar dueños y parcelas, escríbenos a hola@dkampo.es y lo hacemos nosotros.\n\n### 🏢 Ficha de empresa para el administrador\n- Si eres administrador de DKampo, al entrar en una empresa de la lista verás su ficha completa: funciones activas, dueños y parcelas, con altas, importación del PAC e Importar PAC desde PDF.\n\n### ⬆️ Avisos de versión nueva por niveles\n- Cuando hay una actualización disponible, la app te avisa según lo atrasada que esté la tuya: un aviso discreto si es una versión, un recordatorio diario si son varias y un bloqueo que no se puede cerrar si te has quedado muy atrás o si la actualización es obligatoria.\n\nSe instala encima de la versión anterior; los datos no se tocan.",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/android-v1.5.4/DKampo-1.5.4.apk"
+    }
+  ]
 }
