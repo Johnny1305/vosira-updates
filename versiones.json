@@ -15,6 +15,14 @@
   ],
   "android": [
     {
+      "version": "1.5.5",
+      "versionCode": 15,
+      "fecha": "2026-12-31",
+      "obligatoria": false,
+      "notas": "## Novedades de DKampo 1.5.5\n\n### 🎁 DKampo Rewind 2026\n- Ya está aquí tu año en DKampo: un repaso animado con tu superficie, parcelas, dueños, labores y tratamientos, cuadernos firmados, facturas y uso de Vosira.\n- Con música y sonidos propios, confeti, luces y una tarjeta final lista para compartir o guardar como imagen.\n- Puedes verlo desde la portada o el menú hasta el 14 de enero; a partir del 15 desaparece y vuelve en diciembre.",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/android-v1.5.5/DKampo-1.5.5.apk"
+    },
+    {
       "version": "1.5.4",
       "versionCode": 14,
       "fecha": "2026-12-30",
