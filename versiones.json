@@ -15,6 +15,14 @@
   ],
   "android": [
     {
+      "version": "1.5.6",
+      "versionCode": 16,
+      "fecha": "2026-12-31",
+      "obligatoria": false,
+      "notas": "## Novedades de DKampo 1.5.6\n\n### 🎁 DKampo Rewind 2026, estreno de diseño\n- Rewind tiene un aspecto totalmente nuevo: una pantalla por tema con su color, ilustraciones animadas (aros, espiral, sol con porcentaje, abanico, escalera, destellos), cinta giratoria con tu año y barra de progreso por pantallas.\n- Nuevas cifras: tu cultivo número uno con su porcentaje de superficie, altas del año, parcelas con el recinto en el mapa, tu mes más ajetreado, la plaga que más combatiste y cuadernos firmados.\n- La tarjeta final se ha rediseñado con el mismo estilo y sigue sin llevar importes ni datos de tus dueños; puedes compartirla, guardarla como imagen o copiar el resumen.\n- Se puede avanzar tocando la pantalla, deslizando o con los segmentos de arriba; sigue hasta el 14 de enero.",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/android-v1.5.6/DKampo-1.5.6.apk"
+    },
+    {
       "version": "1.5.5",
       "versionCode": 15,
       "fecha": "2026-12-31",
