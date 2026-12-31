@@ -1,6 +1,12 @@
 {
   "escritorio": [
     {
+      "version": "0.2.32",
+      "fecha": "2026-12-31",
+      "obligatoria": false,
+      "notas": "## Novedades de la versión 0.2.32\n\n### 🎁 DKampo Rewind 2026\n- Ya está aquí tu año en DKampo: un repaso animado con tu superficie, parcelas, dueños, labores y tratamientos, cuadernos firmados, facturas y uso de Vosira.\n- Con música y sonidos propios, confeti, luces y una tarjeta final lista para compartir en WhatsApp, X o guardar como imagen.\n- Puedes verlo desde la portada, el menú o tu cuenta hasta el 14 de enero; a partir del 15 desaparece y vuelve en diciembre.\n\nSe instala encima de la versión anterior; los datos no se tocan."
+    },
+    {
       "version": "0.2.31",
       "fecha": "2026-12-30",
       "obligatoria": false,
