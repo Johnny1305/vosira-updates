@@ -1,6 +1,12 @@
 {
   "escritorio": [
     {
+      "version": "0.2.33",
+      "fecha": "2026-12-31",
+      "obligatoria": false,
+      "notas": "## Novedades de la versión 0.2.33\n\n### 🎁 DKampo Rewind 2026, estreno de diseño\n- Rewind tiene un aspecto totalmente nuevo: una pantalla por tema con su color, ilustraciones animadas (aros, espiral, sol con porcentaje, abanico, escalera, destellos), cinta giratoria con tu año y barra de progreso por pantallas.\n- Nuevas cifras: tu cultivo número uno con su porcentaje de superficie, altas del año, parcelas con el recinto en el mapa, tu mes más ajetreado, la plaga que más combatiste y cuadernos firmados.\n- La tarjeta final se ha rediseñado con el mismo estilo y sigue sin llevar importes ni datos de tus dueños; puedes compartirla por WhatsApp o X, guardarla como imagen o copiar el resumen.\n- Se puede avanzar tocando la pantalla, deslizando o con los segmentos de arriba; sigue hasta el 14 de enero.\n\nSe instala encima de la versión anterior; los datos no se tocan."
+    },
+    {
       "version": "0.2.32",
       "fecha": "2026-12-31",
       "obligatoria": false,
