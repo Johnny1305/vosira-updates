@@ -21,6 +21,14 @@
   ],
   "android": [
     {
+      "version": "1.5.7",
+      "versionCode": 17,
+      "fecha": "2026-12-31",
+      "obligatoria": false,
+      "notas": "## Novedades de DKampo 1.5.7\n\n### 🔔 Avisos con sonido también con la app abierta\n- Cuando llega un aviso con DKampo abierta, ahora suena y vibra igual que cuando la app está cerrada: el banner de la parte de arriba ya no llega en silencio.\n- Usa el tono de tu personalidad y respeta si tienes ese tipo de aviso silenciado en los ajustes de Android.\n\nSe instala encima de la versión anterior; los datos no se tocan.",
+      "url": "https://github.com/Johnny1305/vosira-updates/releases/download/android-v1.5.7/DKampo-1.5.7.apk"
+    },
+    {
       "version": "1.5.6",
       "versionCode": 16,
       "fecha": "2026-12-31",
